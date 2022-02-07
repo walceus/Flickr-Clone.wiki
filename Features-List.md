@@ -3,7 +3,7 @@
 * Users can use a demo user
 * Logged in users are directed to their feed
 
-#2. Photos
+# 2. Photos
 * Users can add photos
 * Users can view photos
 * Users can update their photos
